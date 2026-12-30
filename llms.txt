@@ -1,0 +1,12 @@
+# AegonZhan — Zero-Dependency MCP Server Catalog
+
+> Machine-readable AI catalog: https://aegonzhan.github.io/.well-known/ai-catalog.json
+> License: MIT | Runtime: Node.js 24 | Transport: stdio (JSON-RPC 2.0) | Schema: No top-level oneOf/anyOf/allOf, mcp-probe 0 errors / 0 warnings
+
+## Servers
+
+- [TrueSig](https://github.com/AegonZhan/TrueSig): Deterministic local Python/Node API signature verification, deprecation detection, and hallucination suggestions (`truesig_exists`, `truesig_signature`).
+- [Table-Rescue](https://github.com/AegonZhan/Table-Rescue): Offline multi-page PDF table extraction with cross-page row merging, prompt-injection detection, 200-page & Flate decompression guards, and formula-safe CSV export (`table_rescue_preview`, `table_rescue_full`).
+- [SheetDiff](https://github.com/AegonZhan/SheetDiff): Offline semantic XLSX/CSV diff with key-column alignment, format-only separation, ZIP-bomb guards, and hardcoded-formula auditing (`sheetdiff_summary`, `sheetdiff_compare`).
+- [EyeCheck](https://github.com/AegonZhan/EyeCheck): SSRF-proof native Chrome CDP visual QA auditing overflow, overlaps, broken images, contrast, JS errors, blocked external requests, and hidden prompt injections (`eyecheck_summary`, `eyecheck_inspect`).
+- [Stacktrace-Minimizer](https://github.com/AegonZhan/Stacktrace-Minimizer): Folds noisy V8, Python, JVM, and Go stack traces in a timed Worker while redacting Bearer tokens, API keys, cloud tokens, JWTs, PEM blocks, and emails (`stacktrace_summary`, `stacktrace_minimize`).

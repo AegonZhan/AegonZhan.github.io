@@ -1,0 +1,58 @@
+{
+  "catalog_version": "1.0",
+  "owner": "AegonZhan",
+  "homepage": "https://aegonzhan.github.io/",
+  "note": "AI catalog covering all 5 zero-dependency MIT MCP servers for PulseMCP and agent discovery.",
+  "servers": [
+    {
+      "id": "truesig",
+      "name": "TrueSig",
+      "description": "Deterministic local Python/Node API signature verification, deprecation detection, hallucination suggestions, and caching via zero-dependency MCP stdio.",
+      "repository": "https://github.com/AegonZhan/TrueSig",
+      "license": "MIT",
+      "transport": "stdio",
+      "command": ["node", "mcp/server.mjs"],
+      "tools": ["truesig_exists", "truesig_signature"]
+    },
+    {
+      "id": "table-rescue",
+      "name": "Table-Rescue",
+      "description": "Offline complex multi-page PDF table extraction with cross-page row merging, prompt-injection detection, and formula-safe CSV export via zero-dependency MCP stdio.",
+      "repository": "https://github.com/AegonZhan/Table-Rescue",
+      "license": "MIT",
+      "transport": "stdio",
+      "command": ["node", "mcp/server.mjs"],
+      "tools": ["table_rescue_preview", "table_rescue_full"]
+    },
+    {
+      "id": "sheetdiff",
+      "name": "SheetDiff",
+      "description": "Offline XLSX/CSV semantic diff with key-column alignment, format-only separation, and hardcoded-formula auditing via zero-dependency MCP stdio.",
+      "repository": "https://github.com/AegonZhan/SheetDiff",
+      "license": "MIT",
+      "transport": "stdio",
+      "command": ["node", "mcp/server.mjs"],
+      "tools": ["sheetdiff_summary", "sheetdiff_compare"]
+    },
+    {
+      "id": "eyecheck",
+      "name": "EyeCheck",
+      "description": "SSRF-proof zero-dependency native Chrome CDP visual QA auditing overflow, overlaps, broken images, contrast, JS errors, blocked external requests, and hidden prompt injections.",
+      "repository": "https://github.com/AegonZhan/EyeCheck",
+      "license": "MIT",
+      "transport": "stdio",
+      "command": ["node", "mcp/server.mjs"],
+      "tools": ["eyecheck_summary", "eyecheck_inspect"]
+    },
+    {
+      "id": "stacktrace-minimizer",
+      "name": "Stacktrace-Minimizer",
+      "description": "Zero-dependency Node 24 MCP server that folds noisy V8, Python, JVM, and Go stack frames while redacting leaked Bearer tokens, API keys, cloud tokens, JWTs, PEM blocks, and emails before passing traces to an LLM.",
+      "repository": "https://github.com/AegonZhan/Stacktrace-Minimizer",
+      "license": "MIT",
+      "transport": "stdio",
+      "command": ["node", "mcp/server.mjs"],
+      "tools": ["stacktrace_summary", "stacktrace_minimize"]
+    }
+  ]
+}
